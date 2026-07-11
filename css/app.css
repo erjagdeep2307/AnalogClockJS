@@ -1,0 +1,177 @@
+body {
+  padding: 0;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.clockCircle {
+  display: flex;
+  align-items: center;
+  height: 200px;
+  width: 200px;
+  border: 10px solid black;
+  border-radius: 50%;
+  position: relative;
+  padding: 5px;
+}
+.brand{
+  font-weight: 100;
+  font-size: smaller;
+  position: absolute;
+  bottom: 25%;
+  left: calc(50% - 14px);
+  color: goldenrod;
+  z-index: -999;
+
+}
+.number {
+  position: absolute;
+  width: 30px;
+  height: 90px;
+  top: 5px;
+  left: calc(50% - 20px);
+  transform-origin: bottom center;
+  text-align: center;
+  font-weight: bold;
+  padding: 5px;
+  z-index: -9999;
+}
+.number > div {
+  display: inline-block;
+}
+.num-1 {
+  transform: rotate(30deg);
+}
+.num-1 > div {
+  transform: rotate(-30deg);
+}
+.num-2 {
+  transform: rotate(60deg);
+}
+.num-2 > div {
+  transform: rotate(-60deg);
+}
+.num-3 {
+  transform: rotate(90deg);
+}
+.num-3 > div {
+  transform: rotate(-90deg);
+}
+.num-4 {
+  transform: rotate(120deg);
+}
+.num-4 > div {
+  transform: rotate(-120deg);
+}
+.num-5 {
+  transform: rotate(150deg);
+}
+.num-5 > div {
+  transform: rotate(-150deg);
+}
+.num-6 {
+  transform: rotate(180deg);
+}
+.num-6 > div {
+  transform: rotate(-180deg);
+}
+.num-7 {
+  transform: rotate(210deg);
+}
+.num-7 > div {
+  transform: rotate(-210deg);
+}
+.num-8 {
+  transform: rotate(240deg);
+}
+.num-8 > div {
+  transform: rotate(-240deg);
+}
+.num-9 {
+  transform: rotate(270deg);
+}
+.num-9 > div {
+  transform: rotate(-270deg);
+}
+.num-10 {
+  transform: rotate(300deg);
+}
+.num-10 > div {
+  transform: rotate(-300deg);
+}
+.num-11 {
+  transform: rotate(330deg);
+}
+.num-11 > div {
+  transform: rotate(-330deg);
+}
+.num-12 {
+  transform: rotate(360deg);
+}
+.num-12 > div {
+  transform: rotate(-360deg);
+}
+
+.hand{
+  left: 50%;
+  bottom: 50%;
+  position: absolute;
+  background-color: rgb(10, 10, 10);
+  transform-origin: bottom;
+  display: flex;
+  justify-content: center;
+  transition: transform 0.12s cubic-bezier(0.25, 1.15, 0.5, 1);
+}
+.secHand {
+  width: 2px;
+  height: 90px;
+}
+.minHand {
+  width: 2px;
+  height: 80px;
+}
+
+.hrsHand {
+  width: 2px;
+  height: 50px;
+}
+
+
+.arr {
+  position: absolute;
+  top: -5px;
+  /* font-weight: bold; */
+  transform: rotate(-90deg);
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 5px solid #0e0e0e;
+}
+
+
+.clockCenter {
+  width: 8px;
+  height: 8px;
+  border: 1px solid black;
+  border-radius: 50%;
+  position: absolute;
+  top: calc(50%);
+  left: calc(50%);
+  transform: translate(-50%, -50%);
+  background-color: aliceblue;
+  z-index: 20;
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
